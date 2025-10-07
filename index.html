@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manual Translation Workflow Assistant</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2em; background: #f8f8f8; }
+    .step { background: #fff; padding: 1em; margin-bottom: 1em; border-radius: 6px; box-shadow: 0 1px 4px #ddd; }
+    .step h2 { margin-top: 0; }
+    button { background: #ee5253; color: #fff; border: none; padding: 0.5em 1em; border-radius: 4px; cursor: pointer; font-size: 1em; }
+    button:hover { background: #d9434a; }
+    ol { padding-left: 1.5em; }
+  </style>
+</head>
+<body>
+  <h1>Manual Translation Workflow Assistant</h1>
+
+  <div class="step">
+    <h2>Step 1: Split your PDF</h2>
+    <ol>
+      <li>Click the button below to open <b>iLovePDF Split PDF</b>.</li>
+      <li>Upload the manual from your Downloads folder.</li>
+      <li>Choose <b>Fixed Ranges</b> and set 91 pages.</li>
+      <li>Click Split and download the split files.</li>
+    </ol>
+    <button onclick="window.open('https://www.ilovepdf.com/split_pdf', '_blank')">Open iLovePDF Split PDF</button>
+  </div>
+
+  <div class="step">
+    <h2>Step 2: Extract split files</h2>
+    <ol>
+      <li>Extract the zip you downloaded, save the split PDFs into your Downloads folder.</li>
+    </ol>
+  </div>
+
+  <div class="step">
+    <h2>Step 3: Translate each PDF</h2>
+    <ol>
+      <li>Click to open <b>OnlineDocTranslator</b>.</li>
+      <li>Upload each split PDF, set the target language to English, and download the translated versions.</li>
+    </ol>
+    <button onclick="window.open('https://www.onlinedoctranslator.com/en/', '_blank')">Open OnlineDocTranslator</button>
+  </div>
+
+  <div class="step">
+    <h2>Step 4: Merge translated PDFs</h2>
+    <ol>
+      <li>Click to open <b>iLovePDF Merge PDF</b>.</li>
+      <li>Upload all translated PDFs, merge them, and download the merged file.</li>
+    </ol>
+    <button onclick="window.open('https://www.ilovepdf.com/merge_pdf', '_blank')">Open iLovePDF Merge PDF</button>
+  </div>
+
+  <div class="step">
+    <h2>Step 5: Compress & convert to Word</h2>
+    <ol>
+      <li>Click to open <b>iLovePDF Compress PDF</b>.</li>
+      <li>Upload the merged file, compress and download the result.</li>
+      <li>Finally, go to <b>PDF to Word</b>, upload compressed file, and download the docx.</li>
+    </ol>
+    <button onclick="window.open('https://www.ilovepdf.com/compress_pdf', '_blank')">Open iLovePDF Compress PDF</button>
+    <button onclick="window.open('https://www.ilovepdf.com/pdf_to_word', '_blank')">Open iLovePDF PDF to Word</button>
+  </div>
+</body>
+</html>
